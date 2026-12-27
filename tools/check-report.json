@@ -1,0 +1,257 @@
+[
+  {
+    "name": "首页标题",
+    "ok": true,
+    "detail": "力衡 · 理论力学交互实验室"
+  },
+  {
+    "name": "首页 17 张章节卡 / 5 个实验卡",
+    "ok": true,
+    "detail": "17 / 5"
+  },
+  {
+    "name": "首页 KaTeX 渲染且无错误",
+    "ok": true,
+    "detail": "katex=3, err=0"
+  },
+  {
+    "name": "首页 Hero 读数已计算",
+    "ok": true,
+    "detail": "58.3 N / 86.8 N"
+  },
+  {
+    "name": "首页导航激活态",
+    "ok": true,
+    "detail": "4 / 首页"
+  },
+  {
+    "name": "Hero Canvas 已按 DPR 初始化",
+    "ok": true,
+    "detail": "547x348"
+  },
+  {
+    "name": "Hero 拖拽端点改变合力读数",
+    "ok": true,
+    "detail": "58.3 N → 62.5 N, F合=94.7 N"
+  },
+  {
+    "name": "目录页：17 行 / 3 篇 / 标题",
+    "ok": true,
+    "detail": "{\"rows\":17,\"active\":\"章节\",\"parts\":3,\"h1\":\"知识地图\"}"
+  },
+  {
+    "name": "目录页导航激活态",
+    "ok": true,
+    "detail": "章节"
+  },
+  {
+    "name": "第 8 章：标题 / 4 要点 / ≥5 公式 / 逐步例题",
+    "ok": true,
+    "detail": "{\"h1\":\"点的合成运动\",\"part\":\"Relative Motion of a Particle\",\"points\":4,\"formulas\":6,\"steps\":4,\"shown\":1,\"kerr\":0,\"katex\":25,\"aside\":4,\"badge\":\"学习中\",\"ansHidden\":true,\"stepBtn\":\"显示下一步\"}"
+  },
+  {
+    "name": "第 8 章：KaTeX 全部渲染成功",
+    "ok": true,
+    "detail": "katex=25, err=0"
+  },
+  {
+    "name": "第 8 章：结论初始隐藏、按钮初始文案",
+    "ok": true,
+    "detail": "显示下一步"
+  },
+  {
+    "name": "例题：点击一次展开第 2 步",
+    "ok": true,
+    "detail": "{\"shown\":2,\"ans\":true,\"txt\":\"已展示 2 / 4 步\"}"
+  },
+  {
+    "name": "例题：全部展开后显示结论并禁用按钮",
+    "ok": true,
+    "detail": "{\"shown\":4,\"total\":4,\"ans\":false,\"disabled\":true,\"txt\":\"全部步骤已展开\"}"
+  },
+  {
+    "name": "章节：标记已学完并写入 localStorage",
+    "ok": true,
+    "detail": "{\"badge\":\"✓ 已学完\",\"badgeOn\":true,\"btn\":\"取消已学完\",\"stored\":[8]}"
+  },
+  {
+    "name": "章节：取消已学完",
+    "ok": true,
+    "detail": "{\"badge\":\"学习中\",\"btn\":\"标记为已学完\",\"stored\":[]}"
+  },
+  {
+    "name": "17 章全部可渲染（无 KaTeX 错误 / 空公式）",
+    "ok": true,
+    "detail": "累计 katex=360, 公式卡=107"
+  },
+  {
+    "name": "章末自测 / 关联实验链接存在",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "首页反映已学章节与继续学习入口",
+    "ok": true,
+    "detail": "{\"learned\":1,\"cta\":\"继续学习 · 第 17 章 →\",\"href\":\"#/chapter/17\"}"
+  },
+  {
+    "name": "实验台列表：5 个实验卡与路由",
+    "ok": true,
+    "detail": "{\"cards\":5,\"active\":\"交互实验\",\"links\":[\"#/lab/incline\",\"#/lab/river\",\"#/lab/instant\",\"#/lab/pendulum\",\"#/lab/collision\"]}"
+  },
+  {
+    "name": "实验 incline：Canvas 有尺寸 / 滑杆 3 个 / 任务 3 个 / 公式 3 条",
+    "ok": true,
+    "detail": "{\"w\":814,\"h\":450,\"cw\":814,\"ch\":450} 斜面滑块受力分析"
+  },
+  {
+    "name": "实验 incline：调节「inc-th」→ 读数实时更新",
+    "ok": true,
+    "detail": "inc-th: 30 → 45; changed=true"
+  },
+  {
+    "name": "斜面实验：θ=10° 判据为静止，θ=20°/45° 判据为下滑",
+    "ok": true,
+    "detail": "10°→静止; 20°→下滑; 45°→下滑"
+  },
+  {
+    "name": "实验 river：Canvas 有尺寸 / 滑杆 3 个 / 任务 3 个 / 公式 3 条",
+    "ok": true,
+    "detail": "{\"w\":814,\"h\":430,\"cw\":814,\"ch\":430} 小船渡河 · 速度合成"
+  },
+  {
+    "name": "实验 river：调节「riv-vr」→ 读数实时更新",
+    "ok": true,
+    "detail": "riv-vr: 4 → 8; changed=true"
+  },
+  {
+    "name": "实验 instant：Canvas 有尺寸 / 滑杆 2 个 / 任务 3 个 / 公式 3 条",
+    "ok": true,
+    "detail": "{\"w\":814,\"h\":470,\"cw\":814,\"ch\":470} 靠墙滑杆 · 速度瞬心"
+  },
+  {
+    "name": "实验 instant：调节「ins-L」→ 读数实时更新",
+    "ok": true,
+    "detail": "ins-L: 4 → 6; changed=true"
+  },
+  {
+    "name": "实验 pendulum：Canvas 有尺寸 / 滑杆 3 个 / 任务 3 个 / 公式 3 条",
+    "ok": true,
+    "detail": "{\"w\":814,\"h\":480,\"cw\":814,\"ch\":480} 单摆动力学"
+  },
+  {
+    "name": "实验 pendulum：调节「pen-L」→ 读数实时更新",
+    "ok": true,
+    "detail": "pen-L: 1.5 → 3; changed=true"
+  },
+  {
+    "name": "实验 collision：Canvas 有尺寸 / 滑杆 5 个 / 任务 3 个 / 公式 3 条",
+    "ok": true,
+    "detail": "{\"w\":814,\"h\":330,\"cw\":814,\"ch\":330} 一维对心碰撞"
+  },
+  {
+    "name": "实验 collision：调节「col-m1」→ 读数实时更新",
+    "ok": true,
+    "detail": "col-m1: 2 → 5; changed=true"
+  },
+  {
+    "name": "自测：第 3 章 3 题 / 4 选项 / 17 个章节切换 chip",
+    "ok": true,
+    "detail": "{\"count\":\"第 1 / 3 题\",\"q\":\"平面任意力系向作用面内一点 O 简化，所得主矢与主矩的特点是：\",\"chips\":17,\"activeChip\":\"第 3 章\",\"opts\":\"ABCD\",\"nextHidden\":true}"
+  },
+  {
+    "name": "自测：选错后标红、标出正确项并显示解析",
+    "ok": true,
+    "detail": "{\"fb\":\"quiz-feedback bad\",\"fbt\":\"✕\\n回答错误：正确答案是 A\\n主矢等于各力的矢量和，与简化中心的选择无关；主矩等于各力对简化中心之矩的代数和，一般随简化\",\"correct\":1,\"wrong\":1,\"disabled\":true,\"nextHidden\":false}"
+  },
+  {
+    "name": "自测：进入第 3 题",
+    "ok": true,
+    "detail": "{\"count\":\"第 3 / 3 题\",\"opts\":4}"
+  },
+  {
+    "name": "自测：交卷后显示 2/3 结果与逐题回顾",
+    "ok": true,
+    "detail": "{\"title\":\"答对 2 / 3 题\",\"items\":3,\"bad\":1,\"ring\":\"67\",\"hasRetry\":true}"
+  },
+  {
+    "name": "自测：再测一次重置状态",
+    "ok": true,
+    "detail": "{\"card\":true,\"count\":\"第 1 / 3 题\",\"answered\":0}"
+  },
+  {
+    "name": "自测：章节 chip 切换正常",
+    "ok": true,
+    "detail": "第 16 章"
+  },
+  {
+    "name": "自测：全对路径显示 3/3",
+    "ok": true,
+    "detail": "{\"title\":\"答对 3 / 3 题\",\"ok\":3,\"bad\":0}"
+  },
+  {
+    "name": "未知路由显示 404 页面",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "移动端：汉堡按钮显示、导航默认收起",
+    "ok": true,
+    "detail": "{\"toggle\":\"flex\",\"nav\":\"none\"}"
+  },
+  {
+    "name": "移动端首页无横向溢出",
+    "ok": true,
+    "detail": "{\"sw\":390,\"vw\":390,\"bad\":[]}"
+  },
+  {
+    "name": "移动端：点击汉堡展开导航",
+    "ok": true,
+    "detail": "{\"open\":true,\"display\":\"flex\",\"expanded\":\"true\"}"
+  },
+  {
+    "name": "移动端：导航跳转后自动收起",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "移动端目录页无横向溢出",
+    "ok": true,
+    "detail": "{\"sw\":390,\"vw\":390,\"bad\":[]}"
+  },
+  {
+    "name": "移动端章节页：侧栏隐藏、正文自适应",
+    "ok": true,
+    "detail": "{\"aside\":\"none\",\"mainW\":362,\"h1\":\"点的合成运动\"}"
+  },
+  {
+    "name": "移动端章节页无横向溢出",
+    "ok": true,
+    "detail": "{\"sw\":390,\"vw\":390,\"bad\":[]}"
+  },
+  {
+    "name": "移动端实验页：单列布局且画布自适应",
+    "ok": true,
+    "detail": "{\"gridCols\":\"338px\",\"canvasW\":338,\"controlsTop\":874,\"stageBottom\":862}"
+  },
+  {
+    "name": "移动端实验页无横向溢出",
+    "ok": true,
+    "detail": "{\"sw\":390,\"vw\":390,\"bad\":[]}"
+  },
+  {
+    "name": "移动端自测页无横向溢出",
+    "ok": true,
+    "detail": "{\"sw\":390,\"vw\":390,\"bad\":[]}"
+  },
+  {
+    "name": "离线 KaTeX 样式与字体文件已生效",
+    "ok": true,
+    "detail": "{\"total\":20,\"loaded\":2,\"loadedFams\":[\"KaTeX_Main\",\"KaTeX_Math\"],\"ff\":\"KaTeX_Main, math, \\\"Times New Roman\\\", serif\",\"sheetRules\":250}"
+  },
+  {
+    "name": "全程无 JS 异常 / 控制台错误 / 资源加载失败",
+    "ok": true,
+    "detail": ""
+  }
+]
