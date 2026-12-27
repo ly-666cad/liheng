@@ -6,7 +6,7 @@ const path = require("path");
 const os = require("os");
 
 const ROOT = path.resolve(__dirname, "..");
-const INDEX = "file:///" + path.join(ROOT, "index.html").replace(/\\/g, "/");
+const INDEX = process.env.SITE_URL || ("file:///" + path.join(ROOT, "index.html").replace(/\\/g, "/"));
 const SHOTS = path.join(__dirname, "shots");
 fs.mkdirSync(SHOTS, { recursive: true });
 

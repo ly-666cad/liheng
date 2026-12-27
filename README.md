@@ -8,6 +8,13 @@
 
 > 首次打开建议从首页「从第 1 章开始 →」进入；首页右侧的力的合成平行四边形可以拖动 A、B 两个端点实时观察合力变化。
 
+## 在线访问（别人也能随时随地打开）
+
+- **公开网址**：<https://ly-666cad.github.io/liheng/> —— 把链接发给老师、同学，或在自己手机/平板上直接打开即可；不依赖本机是否开机，也不要求在同一 Wi-Fi 下。
+- 网站托管在 **GitHub Pages**（公开仓库 <https://github.com/ly-666cad/liheng>），页面、样式、脚本与 KaTeX 字体全部在仓库内，任何人可访问、克隆或另存离线使用。
+- 首次访问可能需要几秒加载公式字体，之后浏览器会缓存；若所在网络访问 GitHub Pages 较慢，仍可双击本机 `index.html` 离线打开。
+- 本地预览可用 `node tools/serve.js`，然后打开 <http://127.0.0.1:8090/>。
+
 ## 功能地图
 
 | 模块 | 说明 |
@@ -31,6 +38,7 @@
 ```
 liheng/
 ├── index.html              站点入口（页面骨架、导航、页脚、离线 SVG 图标）
+├── .nojekyll               让 GitHub Pages 原样托管静态文件（不做 Jekyll 处理）
 ├── css/style.css           完整设计系统与响应式样式（桌面 / 平板 / 手机）
 ├── js/
 │   ├── data-statics.js     第 1–5 章讲义、公式、例题
@@ -41,6 +49,7 @@ liheng/
 │   └── app.js              单页路由、页面渲染、进度存储、自测逻辑
 ├── vendor/katex/           KaTeX 0.19.4（离线公式渲染，MIT 许可，见 LICENSE.txt）
 └── tools/
+    ├── serve.js            本地预览服务器（node tools/serve.js → http://127.0.0.1:8090/）
     ├── validate.js         数据与公式静态校验脚本（Node）
     ├── cdp-check.js        真实 Chrome 无头端到端自检脚本（Node 原生 WebSocket + CDP）
     ├── check-report.json   最近一次端到端自检的逐项结果
@@ -66,6 +75,11 @@ node tools/validate.js
 # 2) 真实浏览器端到端自检（需要本机有 Chrome 或 Edge）
 node tools/cdp-check.js
 #   → 51 通过 / 0 失败，全程无 JS 异常、控制台错误或资源加载失败
+
+# 3) 对线上公开网址跑同一套自检（可选，本项已对交付版本实跑通过）
+$env:SITE_URL = "https://ly-666cad.github.io/liheng/"
+node tools/cdp-check.js
+#   → 51 通过 / 0 失败
 ```
 
 `cdp-check.js` 覆盖：首页 17 章卡 + 5 实验卡 + KaTeX、Hero 拖拽交互、目录页、第 8 章逐步例题/已学完标记与取消、**17 章逐章渲染与公式检查**（累计 359 个 KaTeX 节点均无错误）、首页「继续学习」联动、实验台 5 卡、**5 个实验逐一调参并验证读数变化**、斜面判据（10° 静止 vs 20°/45° 下滑）、自测答错/答对/交卷/回顾/重测/切换章节/全对路径、404 路由、移动端 390×844 下的汉堡菜单与各页面无横向溢出、离线 KaTeX 样式与字体生效。最近一次结果见 `tools/check-report.json`。
