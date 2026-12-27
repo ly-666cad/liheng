@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>力衡 · 理论力学交互实验室</title>
+  <meta name="description" content="力衡：17 章理论力学交互讲义、5 个可动手的力学实验台、51 道带解析的自测题。从静力学到动力学，把抽象的力变成看得见的运动。">
+  <meta name="theme-color" content="#f4efe4">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%231d2426'/%3E%3Cpath d='M8 28 L18 10 L32 28' fill='none' stroke='%23f5f0e6' stroke-width='2.6' stroke-linejoin='round'/%3E%3Cpath d='M18 10 L18 28' stroke='%23e0703f' stroke-width='2.6'/%3E%3Ccircle cx='18' cy='10' r='2.8' fill='%23e0703f'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">跳到正文</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-in">
+      <a class="brand" href="#/" aria-label="力衡 · 理论力学交互实验室 首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="40" height="40">
+            <rect width="40" height="40" rx="10" fill="#1d2426"/>
+            <path d="M8 28 L18 10 L32 28" fill="none" stroke="#f5f0e6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+            <path d="M18 10 L18 28" stroke="#e0703f" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="18" cy="10" r="2.8" fill="#e0703f"/>
+            <circle cx="18" cy="28" r="2.1" fill="#f5f0e6"/>
+          </svg>
+        </span>
+        <span class="brand-txt">
+          <b>力衡</b>
+          <small>理论力学 · 交互实验室</small>
+        </span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="#/" data-nav="home">首页</a>
+        <a href="index.html" class="nav-kg">知识图谱</a>
+        <a href="#/chapters" data-nav="chapters">章节</a>
+        <a href="#/labs" data-nav="labs">交互实验</a>
+        <a href="#/quiz/1" data-nav="quiz">随堂自测</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-in">
+      <div class="footer-brand">
+        <a class="brand light" href="#/">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="40" height="40">
+              <rect width="40" height="40" rx="10" fill="#f4efe4"/>
+              <path d="M8 28 L18 10 L32 28" fill="none" stroke="#1d2426" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+              <path d="M18 10 L18 28" stroke="#d9602f" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="18" cy="10" r="2.8" fill="#d9602f"/>
+              <circle cx="18" cy="28" r="2.1" fill="#1d2426"/>
+            </svg>
+          </span>
+          <span class="brand-txt"><b>力衡</b><small>理论力学 · 交互实验室</small></span>
+        </a>
+        <p>力学千变，先求其衡。<br>把抽象的力，变成看得见的运动。</p>
+      </div>
+      <div class="footer-col">
+        <h4>学习</h4>
+        <a href="#/">首页</a>
+        <a href="#/chapters">全书目录</a>
+        <a href="#/labs">交互实验台</a>
+        <a href="#/quiz/1">随堂自测</a>
+      </div>
+      <div class="footer-col">
+        <h4>三篇</h4>
+        <a href="#/chapter/1">第一篇 · 静力学</a>
+        <a href="#/chapter/6">第二篇 · 运动学</a>
+        <a href="#/chapter/10">第三篇 · 动力学</a>
+      </div>
+      <div class="footer-col footer-about">
+        <h4>关于本站</h4>
+        <p>所有讲义、实验与自测题均在浏览器本地运行，无需联网、无需注册。内容适用于通用理论力学课程，符号与章节编排以你使用的教材为准。</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 力衡 · 理论力学交互实验室</span>
+      <span>离线可用 · 纯静态页面 · 数据只保存在本机</span>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="vendor/katex/katex.min.js"></script>
+  <script src="js/data-statics.js"></script>
+  <script src="js/data-kinematics.js"></script>
+  <script src="js/data-dynamics.js"></script>
+  <script src="js/data-questions.js"></script>
+  <script src="js/labs.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

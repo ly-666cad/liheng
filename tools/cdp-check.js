@@ -6,7 +6,8 @@ const path = require("path");
 const os = require("os");
 
 const ROOT = path.resolve(__dirname, "..");
-const INDEX = process.env.SITE_URL || ("file:///" + path.join(ROOT, "index.html").replace(/\\/g, "/"));
+const STUDY_TARGET = process.env.STUDY_URL || process.env.SITE_URL || ("file:///" + path.join(ROOT, "study.html").replace(/\\/g, "/"));
+const INDEX = /study\.html/.test(STUDY_TARGET) ? STUDY_TARGET : STUDY_TARGET.replace(/\/?$/, "/") + "study.html";
 const SHOTS = path.join(__dirname, "shots");
 fs.mkdirSync(SHOTS, { recursive: true });
 
@@ -149,7 +150,7 @@ class CDP {
     check("首页 17 张章节卡 / 5 个实验卡", home.cards === 17 && home.labs === 5, `${home.cards} / ${home.labs}`);
     check("首页 KaTeX 渲染且无错误", home.katex >= 3 && home.kerr === 0, `katex=${home.katex}, err=${home.kerr}`);
     check("首页 Hero 读数已计算", /N$/.test(home.f1 || "") && /N$/.test(home.fR || ""), `${home.f1} / ${home.fR}`);
-    check("首页导航激活态", home.nav === 4 && home.active === "首页", `${home.nav} / ${home.active}`);
+    check("首页导航激活态", home.nav === 5 && home.active === "首页", `${home.nav} / ${home.active}`);
     check("Hero Canvas 已按 DPR 初始化", home.cw > 300 && home.ch > 300, `${home.cw}x${home.ch}`);
 
     // 拖动 Hero 端点 A（先于整页截图，避免无头截图改变布局宽度影响 ResizeObserver）

@@ -1,0 +1,361 @@
+{
+  "base": "file:///C:/Users/jxgm/Documents/deepseek-harness/default-workspace/liheng/index.html",
+  "results": [
+    {
+      "name": "page loads and graph renders 86 nodes",
+      "ok": true,
+      "detail": "nodes=86"
+    },
+    {
+      "name": "document title",
+      "ok": true,
+      "detail": "力衡 · 理论力学知识图谱"
+    },
+    {
+      "name": "124 relation lines rendered",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "KG stats 86/124",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hero stats present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "theme cards rendered",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "index lists all 86 nodes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "domain buttons rendered",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "initial solver is crane",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "initial crane value x_R = 1.22",
+      "ok": true,
+      "detail": "1.22"
+    },
+    {
+      "name": "initial crane status stable",
+      "ok": true,
+      "detail": "稳定 · 合力作用点落在两条轨道之间"
+    },
+    {
+      "name": "solver steps typeset with KaTeX",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "solver viz svg present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no page-level JS errors after load",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no external network requests",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop no horizontal overflow",
+      "ok": true,
+      "detail": "delta=0"
+    },
+    {
+      "name": "theme card selects beam tab",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "beam focus path highlights strip",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "beam path nodes highlighted",
+      "ok": true,
+      "detail": "count=6"
+    },
+    {
+      "name": "beam mode label focused",
+      "ok": true,
+      "detail": "推理聚焦 · 简支梁 · 已点亮 6 个节点"
+    },
+    {
+      "name": "beam default RA=15.00 RB=5.00 Mmax=30.00",
+      "ok": true,
+      "detail": "15.00/5.00/30.00"
+    },
+    {
+      "name": "beam F40 L8 a4 gives RA=20 RB=20 M=80",
+      "ok": true,
+      "detail": "20.00/20.00/80.00"
+    },
+    {
+      "name": "beam clamps a<=L (a becomes 5)",
+      "ok": true,
+      "detail": "a=5 RA=0.00 RB=40.00"
+    },
+    {
+      "name": "beam F30 L8 a2.5 gives RA=20.63 RB=9.38",
+      "ok": true,
+      "detail": "20.63/9.38"
+    },
+    {
+      "name": "clicking step highlights its node",
+      "ok": true,
+      "detail": "mode=推理聚焦 · 简支梁 · 当前步骤「平面任意力系平衡方程」"
+    },
+    {
+      "name": "step link opens node detail",
+      "ok": true,
+      "detail": "平面任意力系平衡方程"
+    },
+    {
+      "name": "node detail has formulas KaTeX",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "node detail chapter link",
+      "ok": true,
+      "detail": "study.html#/chapter/3"
+    },
+    {
+      "name": "back returns to solver",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "theme crane renders clean text",
+      "ok": true,
+      "detail": "len=1983"
+    },
+    {
+      "name": "theme crane viz svg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "theme crane katex steps",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "theme car renders clean text",
+      "ok": true,
+      "detail": "len=1747"
+    },
+    {
+      "name": "theme car viz svg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "theme car katex steps",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "theme crank renders clean text",
+      "ok": true,
+      "detail": "len=1379"
+    },
+    {
+      "name": "theme crank viz svg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "theme crank katex steps",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "theme coaster renders clean text",
+      "ok": true,
+      "detail": "len=1544"
+    },
+    {
+      "name": "theme coaster viz svg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "theme coaster katex steps",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "coaster defaults vtop 9.90 vbot 22.14 Nbot 47.0",
+      "ok": true,
+      "detail": "9.90/22.14/47.0"
+    },
+    {
+      "name": "car default sTotal 59.8",
+      "ok": true,
+      "detail": "59.8"
+    },
+    {
+      "name": "car overspeed danger tone",
+      "ok": true,
+      "detail": "弯道超速：120 km/h ＞ 安全限速 71.3 km/h"
+    },
+    {
+      "name": "crank animation advances theta",
+      "ok": true,
+      "detail": "70 -> 86"
+    },
+    {
+      "name": "crank animation updates v live",
+      "ok": true,
+      "detail": "-7.32"
+    },
+    {
+      "name": "crank animation stops",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hover highlights node",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tooltip appears on hover",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "clicking graph node opens detail",
+      "ok": true,
+      "detail": "受力分析与受力图"
+    },
+    {
+      "name": "search suggestions appear",
+      "ok": true,
+      "detail": "count=4"
+    },
+    {
+      "name": "search dims non-matching nodes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "search result opens matching node panel",
+      "ok": true,
+      "detail": "速度瞬心法"
+    },
+    {
+      "name": "search clears after choosing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "chosen node is highlighted",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "domain filter hides statics nodes",
+      "ok": true,
+      "detail": "hidden=28"
+    },
+    {
+      "name": "filter reset shows all nodes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zoom in changes transform",
+      "ok": true,
+      "detail": "translate(-187.07233779907062,-11.517769526600603) scale(1.586)"
+    },
+    {
+      "name": "fit returns to panorama",
+      "ok": true,
+      "detail": "translate(127.71954517469601,186.57530613497397) scale(0.6275951273662131)"
+    },
+    {
+      "name": "index item opens node detail",
+      "ok": true,
+      "detail": "科氏加速度"
+    },
+    {
+      "name": "index item scrolls to workbench",
+      "ok": true,
+      "detail": "scrollY=632"
+    },
+    {
+      "name": "study.html chapters still render",
+      "ok": true,
+      "detail": "title=力衡 · 理论力学交互实验室 rows=17"
+    },
+    {
+      "name": "study.html has knowledge graph nav link",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile graph still 86 nodes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile no horizontal overflow",
+      "ok": true,
+      "detail": "delta=0 sw=390"
+    },
+    {
+      "name": "mobile one-column workbench",
+      "ok": true,
+      "detail": "358px"
+    },
+    {
+      "name": "mobile compact graph labels",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile solver selects car theme",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile solver no overflow",
+      "ok": true,
+      "detail": "delta=0"
+    },
+    {
+      "name": "no page-level JS errors after all interactions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all requests local",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "consoleErrors": []
+}

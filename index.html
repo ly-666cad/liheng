@@ -3,96 +3,311 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>力衡 · 理论力学交互实验室</title>
-  <meta name="description" content="力衡：17 章理论力学交互讲义、5 个可动手的力学实验台、51 道带解析的自测题。从静力学到动力学，把抽象的力变成看得见的运动。">
-  <meta name="theme-color" content="#f4efe4">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%231d2426'/%3E%3Cpath d='M8 28 L18 10 L32 28' fill='none' stroke='%23f5f0e6' stroke-width='2.6' stroke-linejoin='round'/%3E%3Cpath d='M18 10 L18 28' stroke='%23e0703f' stroke-width='2.6'/%3E%3Ccircle cx='18' cy='10' r='2.8' fill='%23e0703f'/%3E%3C/svg%3E">
+  <title>力衡 · 理论力学知识图谱</title>
+  <meta name="description" content="力衡知识图谱：86 个理论力学知识点、124 条语义关系。从静力学、运动学到动力学，在交互图谱中沿着前置、推导与应用链路解决塔机配重、简支梁、汽车制动、曲柄滑块与过山车等真实主题问题。">
+  <meta name="theme-color" content="#060b18">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%230b1426'/%3E%3Cpath d='M8 28 L18 10 L32 28' fill='none' stroke='%23e8f1ff' stroke-width='2.6' stroke-linejoin='round'/%3E%3Cpath d='M18 10 L18 28' stroke='%235eead4' stroke-width='2.6'/%3E%3Ccircle cx='18' cy='10' r='2.8' fill='%235eead4'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="vendor/katex/katex.min.css">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/graph.css">
 </head>
-<body>
-  <a class="skip-link" href="#app">跳到正文</a>
+<body class="kg-body">
+  <a class="skip-link" href="#kgWorkbench">跳到知识图谱</a>
 
-  <header class="site-header" id="siteHeader">
-    <div class="container header-in">
-      <a class="brand" href="#/" aria-label="力衡 · 理论力学交互实验室 首页">
-        <span class="brand-mark" aria-hidden="true">
+  <div class="kg-bg" aria-hidden="true">
+    <div class="kg-bg-grid"></div>
+    <div class="kg-orb kg-orb-a"></div>
+    <div class="kg-orb kg-orb-b"></div>
+    <div class="kg-orb kg-orb-c"></div>
+  </div>
+
+  <header class="kg-header" id="kgHeader">
+    <div class="kg-container kg-header-in">
+      <a class="kg-brand" href="index.html" aria-label="力衡 · 理论力学知识图谱 首页">
+        <span class="kg-logo" aria-hidden="true">
           <svg viewBox="0 0 40 40" width="40" height="40">
-            <rect width="40" height="40" rx="10" fill="#1d2426"/>
-            <path d="M8 28 L18 10 L32 28" fill="none" stroke="#f5f0e6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-            <path d="M18 10 L18 28" stroke="#e0703f" stroke-width="2.5" stroke-linecap="round"/>
-            <circle cx="18" cy="10" r="2.8" fill="#e0703f"/>
-            <circle cx="18" cy="28" r="2.1" fill="#f5f0e6"/>
+            <rect width="40" height="40" rx="11" fill="#0c1730" stroke="#2b4064" stroke-width="1"/>
+            <path d="M8 28 L18 10 L32 28" fill="none" stroke="#e8f1ff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+            <path d="M18 10 L18 28" stroke="#5eead4" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cx="18" cy="10" r="2.8" fill="#5eead4"/>
+            <circle cx="18" cy="28" r="2.1" fill="#e8f1ff"/>
           </svg>
         </span>
-        <span class="brand-txt">
+        <span class="kg-brand-txt">
           <b>力衡</b>
-          <small>理论力学 · 交互实验室</small>
+          <small>理论力学 · 知识图谱</small>
         </span>
       </a>
-      <nav class="main-nav" id="mainNav" aria-label="主导航">
-        <a href="#/" data-nav="home">首页</a>
-        <a href="#/chapters" data-nav="chapters">章节</a>
-        <a href="#/labs" data-nav="labs">交互实验</a>
-        <a href="#/quiz/1" data-nav="quiz">随堂自测</a>
+
+      <nav class="kg-nav" aria-label="主导航">
+        <a href="#kgWorkbench" class="is-active">知识图谱</a>
+        <a href="#kgThemes">主题求解</a>
+        <a href="#kgIndex">知识索引</a>
+        <a href="#kgHow">如何推理</a>
       </nav>
-      <button class="nav-toggle" id="navToggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mainNav">
-        <span></span><span></span><span></span>
-      </button>
+
+      <div class="kg-header-right">
+        <span class="kg-status-pill"><i></i>本地知识引擎<em>ONLINE</em></span>
+        <a class="kg-btn ghost small" href="study.html">学习中心 <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
   </header>
 
-  <main id="app" tabindex="-1"></main>
+  <main id="kgMain">
+    <!-- ================= HERO ================= -->
+    <section class="kg-hero" aria-labelledby="kgTitle">
+      <div class="kg-container kg-hero-in">
+        <div class="kg-hero-copy">
+          <div class="kg-eyebrow reveal"><span class="kg-pulse"></span>THEORETICAL MECHANICS · KNOWLEDGE GRAPH</div>
+          <h1 id="kgTitle" class="reveal">把一本《理论力学》，<br>连成一张<span class="kg-grad">会推理的图谱</span>。</h1>
+          <p class="kg-lede reveal">不是把目录搬上网页，而是让知识彼此相连。选择一道真实问题，图谱会沿着「前置 → 推导 → 应用」的链路自动点亮，把公式、定理、章节与实验串成一条可以验证的解题路径。</p>
+          <div class="kg-hero-actions reveal">
+            <a class="kg-btn primary" href="#kgThemes">从主题问题开始 <span aria-hidden="true">→</span></a>
+            <a class="kg-btn outline" href="#kgWorkbench">直接进入图谱 <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="kg-hero-stats reveal">
+            <div class="kg-hstat"><strong>86</strong><span>知识节点</span></div>
+            <div class="kg-hstat"><strong>124</strong><span>语义关系</span></div>
+            <div class="kg-hstat"><strong>17</strong><span>章讲义支撑</span></div>
+            <div class="kg-hstat"><strong>05</strong><span>可解主题</span></div>
+          </div>
+        </div>
 
-  <footer class="site-footer">
-    <div class="container footer-in">
-      <div class="footer-brand">
-        <a class="brand light" href="#/">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 40 40" width="40" height="40">
-              <rect width="40" height="40" rx="10" fill="#f4efe4"/>
-              <path d="M8 28 L18 10 L32 28" fill="none" stroke="#1d2426" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-              <path d="M18 10 L18 28" stroke="#d9602f" stroke-width="2.5" stroke-linecap="round"/>
-              <circle cx="18" cy="10" r="2.8" fill="#d9602f"/>
-              <circle cx="18" cy="28" r="2.1" fill="#1d2426"/>
-            </svg>
-          </span>
-          <span class="brand-txt"><b>力衡</b><small>理论力学 · 交互实验室</small></span>
-        </a>
-        <p>力学千变，先求其衡。<br>把抽象的力，变成看得见的运动。</p>
+        <div class="kg-hero-side reveal" aria-label="系统概览">
+          <div class="kg-signal-card">
+            <div class="kg-signal-top">
+              <span class="kg-kicker">GRAPH SIGNAL · 实时推理信号</span>
+              <span class="kg-signal-dot" aria-hidden="true"></span>
+            </div>
+            <div class="kg-signal-main">
+              <div class="kg-signal-label">当前示例 · 塔机配重平衡</div>
+              <div class="kg-signal-eq">
+                <span>x<sub>R</sub> = 1.22 m</span>
+                <i>∈</i>
+                <span>[ −2 , +2 ]</span>
+                <b>✓ 稳定</b>
+              </div>
+              <div class="kg-signal-track" aria-hidden="true">
+                <span class="kg-signal-track-fill"></span>
+                <span class="kg-signal-marker"></span>
+              </div>
+              <div class="kg-signal-axis" aria-hidden="true"><span>−d/2</span><span>0</span><span>+d/2</span></div>
+            </div>
+            <ul class="kg-signal-list">
+              <li><i style="--c:#4fd8c8"></i><span>静力学</span><small>受力分析 → 平衡方程</small><em>28 节点</em></li>
+              <li><i style="--c:#8ea2ff"></i><span>运动学</span><small>运动方程 → 速度与加速度</small><em>19 节点</em></li>
+              <li><i style="--c:#f7b45c"></i><span>动力学</span><small>力与运动 → 能量与动量</small><em>28 节点</em></li>
+              <li><i style="--c:#5fe3a8"></i><span>应用与实验</span><small>真实主题 · 可动手验证</small><em>11 节点</em></li>
+            </ul>
+            <div class="kg-signal-foot">每一条结论，都能回溯到图谱里的节点与关系</div>
+          </div>
+        </div>
       </div>
-      <div class="footer-col">
-        <h4>学习</h4>
-        <a href="#/">首页</a>
-        <a href="#/chapters">全书目录</a>
-        <a href="#/labs">交互实验台</a>
-        <a href="#/quiz/1">随堂自测</a>
+    </section>
+
+    <!-- ================= WORKBENCH ================= -->
+    <section class="kg-workbench" id="kgWorkbench" aria-label="知识图谱工作台">
+      <div class="kg-container">
+        <div class="kg-workbench-grid">
+
+          <!-- left rail -->
+          <aside class="kg-rail" aria-label="图谱筛选与搜索">
+            <div class="kg-rail-head">
+              <span class="kg-kicker">EXPLORE</span>
+              <h2>探索图谱</h2>
+            </div>
+
+            <div class="kg-search-wrap">
+              <label class="sr-only" for="kgSearch">搜索知识点</label>
+              <div class="kg-search">
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16.5 16.5 L21 21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                <input id="kgSearch" type="search" placeholder="搜索：瞬心、动能定理…" autocomplete="off" spellcheck="false" aria-label="搜索知识点">
+                <kbd>/</kbd>
+              </div>
+              <div class="kg-suggest" id="kgSuggest" hidden></div>
+            </div>
+
+            <div class="kg-rail-block">
+              <div class="kg-rail-title"><span>知识域</span><button type="button" id="kgFilterAll">全部显示</button></div>
+              <div class="kg-domains" id="kgDomains"></div>
+            </div>
+
+            <div class="kg-rail-block">
+              <div class="kg-rail-title"><span>关系语义</span><small>EDGE TYPES</small></div>
+              <ul class="kg-edge-legend">
+                <li><i class="line prereq"></i><span><b>前置基础</b>概念或方法是另一知识的基础</span></li>
+                <li><i class="line derive"></i><span><b>推导发展</b>由已有知识推出新的定理</span></li>
+                <li><i class="line apply"></i><span><b>应用求解</b>知识进入真实主题的求解</span></li>
+                <li><i class="line verify"></i><span><b>实验验证</b>交互实验可动手验证</span></li>
+              </ul>
+            </div>
+
+            <div class="kg-rail-block kg-rail-tip">
+              <div class="kg-rail-title"><span>怎么读这张图</span></div>
+              <p>节点越大，连接越多。先点亮一个主题，看推理链如何被高亮；再点击任意节点，回到定义、公式与所在章节。</p>
+              <p class="kg-rail-tip-sub">拖拽节点可以重新布局 · 滚轮或双指缩放</p>
+            </div>
+          </aside>
+
+          <!-- graph -->
+          <div class="kg-canvas-col" id="kgGraphCol">
+            <div class="kg-canvas" id="kgCanvas">
+              <svg id="kgSvg" role="img" aria-label="理论力学知识图谱：86 个节点与 124 条关系的交互网络"></svg>
+              <div class="kg-canvas-head">
+                <div class="kg-mode"><span class="kg-mode-dot"></span><span id="kgModeLabel">全景图谱 · 点击任意节点开始</span></div>
+                <div class="kg-tools" role="group" aria-label="图谱视图控制">
+                  <button type="button" id="kgZoomOut" aria-label="缩小图谱" title="缩小">−</button>
+                  <button type="button" id="kgZoomIn" aria-label="放大图谱" title="放大">＋</button>
+                  <button type="button" id="kgFit" class="wide" title="回到全景">全景</button>
+                </div>
+              </div>
+              <div class="kg-tip" id="kgTip" role="tooltip"></div>
+              <div class="kg-canvas-hint"><span class="kg-mouse" aria-hidden="true"></span>拖拽节点 · 滚轮缩放 · 点击查看知识详情</div>
+            </div>
+            <div class="kg-path-strip" id="kgPathStrip" hidden>
+              <div class="kg-path-info">
+                <span class="kg-path-kicker">ACTIVE PATH · 当前推理路径</span>
+                <strong id="kgPathTitle"></strong>
+              </div>
+              <div class="kg-path-nodes" id="kgPathNodes"></div>
+              <button type="button" class="kg-path-exit" id="kgClearPath">退出聚焦</button>
+            </div>
+          </div>
+
+          <!-- right panel -->
+          <aside class="kg-panel" id="kgPanel" aria-label="主题求解器与节点详情" aria-live="polite"></aside>
+        </div>
       </div>
-      <div class="footer-col">
-        <h4>三篇</h4>
-        <a href="#/chapter/1">第一篇 · 静力学</a>
-        <a href="#/chapter/6">第二篇 · 运动学</a>
-        <a href="#/chapter/10">第三篇 · 动力学</a>
+    </section>
+
+    <!-- ================= THEMES ================= -->
+    <section class="kg-themes-section" id="kgThemes" aria-labelledby="kgThemesTitle">
+      <div class="kg-container">
+        <div class="kg-sec-head">
+          <div>
+            <div class="kg-kicker">THEME SOLVER · 五道真实问题</div>
+            <h2 id="kgThemesTitle">不是检索答案，而是<br><span class="kg-grad">沿着图谱把答案推出来</span>。</h2>
+          </div>
+          <p>每个主题都对应图谱中的一条推理链。调节参数，右侧的结果、示意图与分步推导会实时更新；点击任意一步，就能落到图中对应的知识点，再一路回到 17 章讲义。</p>
+        </div>
+        <div class="kg-theme-cards" id="kgThemeCards"></div>
       </div>
-      <div class="footer-col footer-about">
-        <h4>关于本站</h4>
-        <p>所有讲义、实验与自测题均在浏览器本地运行，无需联网、无需注册。内容适用于通用理论力学课程，符号与章节编排以你使用的教材为准。</p>
+    </section>
+
+    <!-- ================= HOW ================= -->
+    <section class="kg-how" id="kgHow" aria-labelledby="kgHowTitle">
+      <div class="kg-container">
+        <div class="kg-sec-head">
+          <div>
+            <div class="kg-kicker">HOW IT REASONS · 图谱如何推理</div>
+            <h2 id="kgHowTitle">三层结构，<br>让知识从“被查到”变成“被用到”。</h2>
+          </div>
+          <p>图谱不是把网页链接摆成星图。每个节点都带有类型、所属章节与定义，每条边都说明“为什么相连”；主题求解器再把它们组织成可以代入数字验算的推理链。</p>
+        </div>
+        <div class="kg-how-grid">
+          <article class="kg-how-card">
+            <span class="kg-how-no">01</span>
+            <div class="kg-how-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="36" height="36"><circle cx="12" cy="14" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="35" cy="10" r="3" fill="currentColor"/><circle cx="26" cy="30" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="10" cy="38" r="3" fill="currentColor"/><circle cx="39" cy="36" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15 13 L32 11 M15 17 L23 27 M29 28 L36 33 M24 33 L13 36 M14 15 L37 34" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".6"/></svg>
+            </div>
+            <h3>把讲义拆成知识节点</h3>
+            <p>17 章理论力学被整理成 86 个可点开的知识节点：概念、定理、方法与公式各归其位，每个节点都保留所属章节，随时可以回到原文。</p>
+            <div class="kg-how-meta"><span>静力学 28</span><span>运动学 19</span><span>动力学 28</span><span>应用与实验 11</span></div>
+          </article>
+          <article class="kg-how-card">
+            <span class="kg-how-no">02</span>
+            <div class="kg-how-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="36" height="36"><path d="M8 24 H18 M30 24 H40" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><rect x="18" y="15" width="12" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M21 24 H27" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="8" cy="24" r="3" fill="currentColor"/><circle cx="40" cy="24" r="3" fill="currentColor"/></svg>
+            </div>
+            <h3>用有类型的关系串联推理</h3>
+            <p>“前置基础、推导发展、应用求解、实验验证”四类关系，把离散知识点连接成可解释的链路。选择一个主题，推理所依赖的前置节点会依次点亮。</p>
+            <div class="kg-how-meta"><span>124 条有向关系</span><span>可筛选</span><span>可搜索</span><span>可拖拽</span></div>
+          </article>
+          <article class="kg-how-card">
+            <span class="kg-how-no">03</span>
+            <div class="kg-how-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="36" height="36"><path d="M10 36 H38 M10 36 V12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M12 30 L19 22 L26 26 L35 13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="35" cy="13" r="3" fill="currentColor"/></svg>
+            </div>
+            <h3>代入数字，实时求解与验证</h3>
+            <p>五个主题覆盖静力学、运动学与动力学：拖动参数，结果、受力示意图和每一步公式同步变化。所有模型都能在原有实验台与自测题中找到呼应。</p>
+            <div class="kg-how-meta"><span>塔机配重</span><span>简支梁</span><span>汽车安全</span><span>曲柄滑块</span><span>过山车</span></div>
+          </article>
+        </div>
+        <div class="kg-how-banner">
+          <div>
+            <strong>想进一步读定义、看例题、动手做实验？</strong>
+            <span>原来的 17 章交互讲义、5 个实验台与 51 道自测题全部保留。</span>
+          </div>
+          <a class="kg-btn primary" href="study.html">进入学习中心 <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
-    </div>
-    <div class="container footer-bottom">
-      <span>© 2026 力衡 · 理论力学交互实验室</span>
-      <span>离线可用 · 纯静态页面 · 数据只保存在本机</span>
+    </section>
+
+    <!-- ================= INDEX ================= -->
+    <section class="kg-index" id="kgIndex" aria-labelledby="kgIndexTitle">
+      <div class="kg-container">
+        <div class="kg-sec-head">
+          <div>
+            <div class="kg-kicker">KNOWLEDGE INDEX · 知识索引</div>
+            <h2 id="kgIndexTitle">全部知识点，一目了然。</h2>
+          </div>
+          <p>点击任意条目，将在图谱中定位并打开该知识点的定义、本章公式与相邻知识。</p>
+        </div>
+        <div class="kg-index-grid" id="kgIndexGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="kg-footer">
+    <div class="kg-container">
+      <div class="kg-footer-top">
+        <div class="kg-footer-brand">
+          <a class="kg-brand" href="index.html" aria-label="力衡知识图谱首页">
+            <span class="kg-logo" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="40" height="40">
+                <rect width="40" height="40" rx="11" fill="#0c1730" stroke="#2b4064" stroke-width="1"/>
+                <path d="M8 28 L18 10 L32 28" fill="none" stroke="#e8f1ff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+                <path d="M18 10 L18 28" stroke="#5eead4" stroke-width="2.4" stroke-linecap="round"/>
+                <circle cx="18" cy="10" r="2.8" fill="#5eead4"/><circle cx="18" cy="28" r="2.1" fill="#e8f1ff"/>
+              </svg>
+            </span>
+            <span class="kg-brand-txt"><b>力衡</b><small>理论力学 · 知识图谱</small></span>
+          </a>
+          <p>力学千变，先求其衡。<br>让公式不再孤立，让知识彼此相连。</p>
+        </div>
+        <div class="kg-footer-col">
+          <h4>图谱</h4>
+          <a href="#kgWorkbench">交互图谱</a>
+          <a href="#kgThemes">主题求解器</a>
+          <a href="#kgIndex">知识索引</a>
+          <a href="#kgHow">推理机制</a>
+        </div>
+        <div class="kg-footer-col">
+          <h4>学习中心</h4>
+          <a href="study.html">讲义首页</a>
+          <a href="study.html#/chapters">全书目录</a>
+          <a href="study.html#/labs">交互实验台</a>
+          <a href="study.html#/quiz/1">随堂自测</a>
+        </div>
+        <div class="kg-footer-col kg-footer-about">
+          <h4>关于这张图谱</h4>
+          <p>面向理论力学课程的知识图谱与主题求解器，覆盖静力学、运动学、动力学三篇共 17 章，并配有 5 个可交互的真实主题模型。全部计算在浏览器本地完成，无需联网、无需登录。</p>
+        </div>
+      </div>
+      <div class="kg-footer-bottom">
+        <span>© 2026 力衡 · 理论力学知识图谱</span>
+        <span>纯静态页面 · 数据只保存在本机 · 学习中心：17 章讲义 / 5 个实验 / 51 道自测</span>
+      </div>
     </div>
   </footer>
 
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div class="kg-toast" id="kgToast" role="status" aria-live="polite"></div>
 
+  <script src="vendor/d3/d3.min.js"></script>
   <script src="vendor/katex/katex.min.js"></script>
   <script src="js/data-statics.js"></script>
   <script src="js/data-kinematics.js"></script>
   <script src="js/data-dynamics.js"></script>
-  <script src="js/data-questions.js"></script>
-  <script src="js/labs.js"></script>
-  <script src="js/app.js"></script>
+  <script src="js/kg-data.js"></script>
+  <script src="js/kg-app.js"></script>
 </body>
 </html>
