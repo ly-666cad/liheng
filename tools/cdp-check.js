@@ -50,6 +50,7 @@ class CDP {
   const proc = spawn(CHROME, [
     "--headless=new", `--remote-debugging-port=${PORT}`, `--user-data-dir=${userDir}`,
     "--window-size=1440,1000", "--no-first-run", "--no-default-browser-check", "--disable-extensions",
+    ...(/^https:/.test(INDEX) ? ["--disable-http2", "--disable-quic"] : []),
     "--allow-file-access-from-files", "--hide-scrollbars", "about:blank"
   ], { stdio: "ignore" });
 
@@ -88,7 +89,7 @@ class CDP {
       if (r.exceptionDetails) throw new Error("eval 失败: " + (r.exceptionDetails.exception && r.exceptionDetails.exception.description || r.exceptionDetails.text) + " :: " + expression.slice(0, 80));
       return r.result.value;
     };
-    const waitFor = async (expr, timeout = 6000) => {
+    const waitFor = async (expr, timeout = 12000) => {
       const t0 = Date.now();
       while (Date.now() - t0 < timeout) {
         try { if (await ev(expr)) return true; } catch (e) { /* retry */ }
@@ -137,7 +138,7 @@ class CDP {
     /* ================= 桌面：首页 ================= */
     await cdp.send("Emulation.setDeviceMetricsOverride", { width: 1440, height: 1000, deviceScaleFactor: 1, mobile: false });
     await cdp.send("Page.navigate", { url: INDEX });
-    await waitFor(`document.querySelector('#heroMount canvas') !== null`);
+    await waitFor(`document.querySelector('#heroMount canvas') !== null`, 30000);
     await sleep(700);
     const home = await ev(`(() => ({
       title: document.title, cards: document.querySelectorAll('.ch-card').length, labs: document.querySelectorAll('.lab-tcard').length,

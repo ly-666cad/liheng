@@ -8,6 +8,8 @@ const os = require('os');
 
 const ROOT = path.resolve(__dirname, '..');
 const BASE = process.env.SITE_URL || ('file:///' + path.join(ROOT, 'index.html').replace(/\\/g, '/'));
+const SITE_ORIGIN = /^https?:/.test(BASE) ? new URL(BASE).origin : null;
+const isLocalReq = u => /^(file:|data:|blob:)/.test(u) || (SITE_ORIGIN && u.indexOf(SITE_ORIGIN + '/') === 0);
 const SHOTS = path.join(__dirname, 'shots');
 fs.mkdirSync(SHOTS, { recursive: true });
 
@@ -53,6 +55,7 @@ class CDP {
   const proc = spawn(CHROME, [
     '--headless=new', `--remote-debugging-port=${PORT}`, `--user-data-dir=${userDir}`,
     '--window-size=1440,1000', '--no-first-run', '--no-default-browser-check', '--disable-extensions',
+    ...(/^https:/.test(BASE) ? ['--disable-http2', '--disable-quic'] : []),
     '--allow-file-access-from-files', '--hide-scrollbars', 'about:blank'
   ], { stdio: 'ignore' });
 
@@ -148,7 +151,7 @@ class CDP {
     check('solver steps typeset with KaTeX', await ev(`document.querySelectorAll('#kgPanel .kg-step-tex .katex').length`) >= 5);
     check('solver viz svg present', await ev(`!!document.querySelector('#kgPanel #kgViz svg')`));
     check('no page-level JS errors after load', consoleErrors.length === 0, consoleErrors.join(' | '));
-    check('no external network requests', requests.every(u => /^(file:|data:|blob:)/.test(u)), requests.filter(u => !/^(file:|data:|blob:)/.test(u)).join(', '));
+    check('no external network requests', requests.every(isLocalReq), requests.filter(u => !isLocalReq(u)).join(', '));
     const sw0 = await ev(`document.documentElement.scrollWidth - window.innerWidth`);
     check('desktop no horizontal overflow', sw0 <= 1, 'delta=' + sw0);
 
@@ -334,7 +337,7 @@ class CDP {
 
     /* final error checks */
     check('no page-level JS errors after all interactions', consoleErrors.length === 0, consoleErrors.join(' | '));
-    const badReq = requests.filter(u => !/^(file:|data:|blob:)/.test(u));
+    const badReq = requests.filter(u => !isLocalReq(u));
     check('all requests local', badReq.length === 0, badReq.slice(0, 5).join(', '));
   } catch (err) {
     check('test script completed without throwing', false, err && err.message);

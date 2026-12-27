@@ -1,5 +1,5 @@
 {
-  "base": "file:///C:/Users/jxgm/Documents/deepseek-harness/default-workspace/liheng/index.html",
+  "base": "https://ly-666cad.github.io/liheng/",
   "results": [
     {
       "name": "page loads and graph renders 86 nodes",
@@ -224,12 +224,12 @@
     {
       "name": "crank animation advances theta",
       "ok": true,
-      "detail": "70 -> 86"
+      "detail": "70 -> 90"
     },
     {
       "name": "crank animation updates v live",
       "ok": true,
-      "detail": "-7.32"
+      "detail": "-7.21"
     },
     {
       "name": "crank animation stops",
@@ -289,12 +289,12 @@
     {
       "name": "zoom in changes transform",
       "ok": true,
-      "detail": "translate(-187.07233779907062,-11.517769526600603) scale(1.586)"
+      "detail": "translate(-187.57859023753304,-11.063407133189628) scale(1.586)"
     },
     {
       "name": "fit returns to panorama",
       "ok": true,
-      "detail": "translate(127.71954517469601,186.57530613497397) scale(0.6275951273662131)"
+      "detail": "translate(126.98587723239186,186.04750954906908) scale(0.6284912682378693)"
     },
     {
       "name": "index item opens node detail",
